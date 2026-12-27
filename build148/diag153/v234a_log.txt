@@ -1,0 +1,355 @@
+--------- beginning of main
+12-27 13:23:42.967  5287  5287 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color,raw:am start -n com.aniplex.kirarafantasia/com.google.firebase.MessagingUnityPlayerActivity'
+12-27 13:23:43.052  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+--------- beginning of system
+12-27 13:23:43.055  1869  3631 V OplusConfineModeManagerService: handleCurrentModeIntercept return, invalid aInfo:null
+12-27 13:23:43.056  1869  3631 D OplusInterceptActivityHelper: Skip intercepting for boot reg, check if the activityInfo or context is null.
+12-27 13:23:43.056  1869  3631 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.aniplex.kirarafantasia/com.google.firebase.MessagingUnityPlayerActivity mCallingUid=2000} with LAUNCH_MULTIPLE from uid 2000 result code=-92
+12-27 13:23:43.056  1869  3412 E UAH_JNI : uah_event_acquire ! cmdId: 2 ,strPkg: , strIdent: com.android.server.wm, timeout: 500
+12-27 13:23:43.056  1869  3412 I [UAH_CLIENT]: UahEventAcquire, cmdid:2, pkg:none, identity:com.android.server.wm
+12-27 13:23:43.256  1869  4003 I OplusHansManager : unfreeze uid: 10314 com.ss.android.ugc.tiktok.lite pids: [29568] reason: AsyncBinder scene: LcdOn
+12-27 13:23:43.257  1869  3997 I OplusHansManager : uid=10314, pkg=com.ss.android.ugc.tiktok.lite F exit(), F stay=4, reason=AsyncBinder
+12-27 13:23:43.258  3921  3921 D OplusTelephonyController: onSignalStrengthChanged: SignalStrength=SignalStrength:{mCdma=CellSignalStrengthCdma: cdmaDbm=2147483647 cdmaEcio=2147483647 evdoDbm=2147483647 evdoEcio=2147483647 evdoSnr=2147483647 level=0,mGsm=CellSignalStrengthGsm: rssi=2147483647 ber=2147483647 mTa=2147483647 mLevel=0,mWcdma=CellSignalStrengthWcdma: ss=2147483647 ber=2147483647 rscp=2147483647 ecno=2147483647 level=0,mTdscdma=CellSignalStrengthTdscdma: rssi=2147483647 ber=2147483647 rscp=2147483647 level=0,mLte=CellSignalStrengthLte: rssi=-73 rsrp=-106 rsrq=-13 rssnr=3 cqiTableIndex=2147483647 cqi=2147483647 ta=2147483647 level=3 parametersUseForLevel=0,mNr=CellSignalStrengthNr:{ csiRsrp = 2147483647 csiRsrq = 2147483647 csiCqiTableIndex = 2147483647 csiCqiReport = [] ssRsrp = 2147483647 ssRsrq = 2147483647 ssSinr = 2147483647 level = 0 parametersUseForLevel = 0 timingAdvance = 2147483647 },primary=CellSignalStrengthLte}
+12-27 13:23:43.294  1869  3997 I OplusHansManager : uid=10421, pkg=com.ecr.helper.tool F enter(), M stay=3
+12-27 13:23:43.295  1869  3997 I OplusHansManager : freeze uid: 10421 com.ecr.helper.tool pids: [8806] scene: LcdOn
+12-27 13:23:43.296 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = PKG, targetUid = 10421, pkgCmd = ADD_ONE_UID
+12-27 13:23:43.307  1869  3997 I OplusHansManager : uid=10310, pkg=com.shrey.androiddex F enter(), M stay=3
+12-27 13:23:43.308  1869  3997 I OplusHansManager : freeze uid: 10310 com.shrey.androiddex pids: [8829] scene: LcdOn
+12-27 13:23:43.309 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = PKG, targetUid = 10310, pkgCmd = ADD_ONE_UID
+12-27 13:23:43.318  1869  3997 I OplusHansManager : uid=10350, pkg=me.timschneeberger.rootlessjamesdsp F enter(), M stay=3
+12-27 13:23:43.320  1869  3997 I OplusHansManager : freeze uid: 10350 me.timschneeberger.rootlessjamesdsp pids: [9874] scene: LcdOn
+12-27 13:23:43.320 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = PKG, targetUid = 10350, pkgCmd = ADD_ONE_UID
+12-27 13:23:44.058  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:44.071  1869  2569 D OplusSmartBrightnessController: handleMessage MSG_LUX_CHANGED, mLux:287.28973 luxQueue=[287.28973, 287.28973, 287.28973, 287.28973, 287.28973, 287.28973]
+12-27 13:23:44.167  1869  3320 D WifiStaIfaceHidlImpl: getCachedScanData is not implemented by HIDL
+12-27 13:23:44.180  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:true
+12-27 13:23:44.181  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:false
+12-27 13:23:44.194  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:true
+12-27 13:23:44.194  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:false
+12-27 13:23:44.221  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:44.297 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = FROZEN_TRANS, targetUid = 10421, pkgCmd = PKG_CMD_MAX
+12-27 13:23:44.309 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = FROZEN_TRANS, targetUid = 10310, pkgCmd = PKG_CMD_MAX
+12-27 13:23:44.321 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = FROZEN_TRANS, targetUid = 10350, pkgCmd = PKG_CMD_MAX
+12-27 13:23:44.763  1869  3997 I OplusHansManager : uid=10314, pkg=com.ss.android.ugc.tiktok.lite can not transition from M to F. reason: AsyncBinder
+12-27 13:23:44.931  1412  1570 D vendor.oplus.hardware.charger-V3-service: read content:,337,322,4362,4362,0,500,3400,100,100,1,4,-1,4900,100,1,1048704,1,1,0,0,4435,0,0,0,0,0,1,0,-2740,0,4,2,0,0
+12-27 13:23:44.931  1412  1570 D vendor.oplus.hardware.charger-V3-service: , ret_value:107
+12-27 13:23:44.931  1412  1570 D vendor.oplus.hardware.charger-V3-service: gmtime: 2026-12-27-13-23-44
+12-27 13:23:45.047  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:45.084  5287  5287 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color,raw:pidof com.aniplex.kirarafantasia'
+12-27 13:23:45.114  1453  5066 D SurfaceFlinger: captureDisplay from pid 1453 uid -1 display 4630946962717273473
+12-27 13:23:45.215  1869  3631 W PackageConfigPersister: App-specific configuration not found for packageName: com.paget96.batteryguru and userId: 0
+12-27 13:23:45.240  1869  3631 W PackageConfigPersister: App-specific configuration not found for packageName: com.paget96.batteryguru and userId: 0
+12-27 13:23:45.250  1869  3631 D NotificationService--NotificationRecord: isSupportRearLight , isRearLight = false mLedRM = false isMultilLed = false
+12-27 13:23:45.252  1869  3631 I OplusStatusBarManagerServiceEnhance:  getTopIsFullscreen mTopIsFullscreen: false
+12-27 13:23:45.253  1869  3631 W ActivityManager: Permission Denial: getTopApplicationInfo from pid=16441, uid=10549 requires oplus.permission.OPLUS_COMPONENT_SAFE
+12-27 13:23:45.253  1869  3631 E OplusNotificationCenter: getForegroundApplication exception
+12-27 13:23:45.255  1869  1869 D NotificationService--OplusNotificationManagerServiceExtImpl: isForwardToAssistants: true, case : Is local notification
+12-27 13:23:45.255  1869  1869 D NotificationService: This application enqueue notifications is need postDelayed mcsAssistantDelayTime: 100
+12-27 13:23:45.295  1869  4003 I OplusHansManager : unfreeze uid: 10421 com.ecr.helper.tool pids: [8806] reason: AsyncBinder scene: LcdOn
+12-27 13:23:45.296  1869  3997 I OplusHansManager : uid=10421, pkg=com.ecr.helper.tool F exit(), F stay=2, reason=AsyncBinder
+12-27 13:23:45.300  1869  4003 I OplusHansManager : unfreeze uid: 10310 com.shrey.androiddex pids: [8829] reason: AsyncBinder scene: LcdOn
+12-27 13:23:45.302  1869  3997 I OplusHansManager : uid=10310, pkg=com.shrey.androiddex F exit(), F stay=1, reason=AsyncBinder
+12-27 13:23:45.304  1869  4003 I OplusHansManager : unfreeze uid: 10350 me.timschneeberger.rootlessjamesdsp pids: [9874] reason: AsyncBinder scene: LcdOn
+12-27 13:23:45.306  1869  3997 I OplusHansManager : uid=10350, pkg=me.timschneeberger.rootlessjamesdsp F exit(), F stay=1, reason=AsyncBinder
+12-27 13:23:45.314  3567  3567 E tztt    : updateNotificationListOnKg size:0
+12-27 13:23:45.320  1869  3231 D FusionLightExtImpl: processRawLux stop to shot
+12-27 13:23:45.321  1869  3231 D FusionLightExtImpl: processRawLux ShotOnce, after outEvent->light = 287.289734, comp_lux = 456.538422, RGB(138.000000, 161.000000, 186.000000), C = 20.000000, threshold = 1000, mBrightLevel = 1091
+12-27 13:23:45.323  1869  2569 D OplusSmartBrightnessController: handleMessage MSG_LUX_CHANGED, mLux:287.28973 luxQueue=[287.28973, 287.28973, 287.28973, 287.28973, 287.28973, 287.28973]
+12-27 13:23:45.346  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:45.504  3567  3567 I SystemUi--Keyguard: OplusLockScreenWallpaper-->loadBitmap drawable true, type: 0
+12-27 13:23:45.508  1869  4182 D NotificationService--OplusNavigationManager: Notification--isSuppressedByDriveMode--userId:-1,mode:false
+12-27 13:23:45.550  3567  3567 E tztt    : updateNotificationListOnKg size:0
+12-27 13:23:45.564  3567  3567 I SystemUi--Keyguard: KeyguardUtils-->density is 0 sInitialDisplayDensity:480
+12-27 13:23:45.583  3567  4288 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-27 13:23:45.585  3567  4288 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-27 13:23:45.602  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:45.606  3567  3567 I SystemUi--Keyguard: KeyguardUtils-->density is 0 sInitialDisplayDensity:480
+12-27 13:23:45.612  3567  3567 I SystemUi--Keyguard: KeyguardUtils-->density is 0 sInitialDisplayDensity:480
+12-27 13:23:45.624  3567  3567 E tztt    : updateNotificationListOnKg size:0
+12-27 13:23:45.629  3567  3567 I SystemUi--Keyguard: KeyguardUtils-->density is 0 sInitialDisplayDensity:480
+12-27 13:23:45.659  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:46.068  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:46.196  1869  3320 D WifiStaIfaceHidlImpl: getCachedScanData is not implemented by HIDL
+12-27 13:23:46.219  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:true
+12-27 13:23:46.220  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:false
+12-27 13:23:46.226  3567  4105 D WifiStatusTracker: mNetworkCallback onCapabilitiesChanged network:168 mPrimaryNetworkId:168
+12-27 13:23:46.230  1067  1075 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS ignoring one-way or null-reply transaction due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+12-27 13:23:46.231  3567  4105 I SystemUi--Statusbar: NetworkController.WifiSignalController-->handleStatusUpdated state=3 enabled=true connected=true isDefaultNetwork=true rssi=-70 level=3 wifiStandard=5 statusLabel=null isDirty=false
+12-27 13:23:46.233  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:true
+12-27 13:23:46.233  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:false
+12-27 13:23:46.235  1869  3421 D SystemNetworkObserver: wifi network 168 nc changed, primary=true
+12-27 13:23:46.235  1869  3421 D SystemNetworkObserver: default network nc changed 168
+12-27 13:23:46.236 16867 16970 D NetworkChangeCallback: onCapabilitiesChanged: cachedDefaultNetwork=168 iface=wlan0
+12-27 13:23:46.236 16867  7415 D gojni   : NetworkChangeCallback: onCapabilitiesChanged: cachedDefaultNetwork=168 iface=wlan0
+12-27 13:23:46.238  1067  4720 I NearbyMediums: Wifi changed new SSID: [REDACTED]
+12-27 13:23:46.238  1067  4720 I NearbyMediums: WifiLanConnectivityInfo is not changed, skip notify.
+12-27 13:23:46.240  1869  4182 D OplusSlaNetworkManager: isPrimaryWifi:true network:168
+12-27 13:23:46.241  8805  8962 I ONet.Lan_LanConnectManager: (LanConnectivityReceiver.java:10)onRssiChanged, but do not need sync to remote!
+12-27 13:23:46.244  1869  4003 I OplusHansManager : unfreeze uid: 10450 jp.co.yahoo.android.yshopping pids: [28699] reason: AsyncBinder scene: LcdOn
+12-27 13:23:46.246  1869  3997 I OplusHansManager : uid=10450, pkg=jp.co.yahoo.android.yshopping F exit(), F stay=22, reason=AsyncBinder
+12-27 13:23:46.247 15202 15246 I ehnb    : Connection state change: onCapabilitiesChanged, data connection: WIFI, manual connection eligibility: false, ntn roaming: false
+12-27 13:23:46.248 15202 15246 I ehnb    : New default data network: wifi
+12-27 13:23:46.278  1869  3997 I OplusHansManager : uid=10314, pkg=com.ss.android.ugc.tiktok.lite F enter(), M stay=3
+12-27 13:23:46.292  1869  3997 I OplusHansManager : freeze uid: 10314 com.ss.android.ugc.tiktok.lite pids: [29568] scene: LcdOn
+12-27 13:23:46.294 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = PKG, targetUid = 10314, pkgCmd = ADD_ONE_UID
+12-27 13:23:46.576  1869  2569 D OplusSmartBrightnessController: handleMessage MSG_LUX_CHANGED, mLux:287.28973 luxQueue=[287.28973, 287.28973, 287.28973, 287.28973, 287.28973, 287.28973]
+12-27 13:23:46.675  1067  4720 I NearbyMediums: No BLE Fast/GATT advertisements found in the latest cycle.
+12-27 13:23:46.676  1067  4720 I NearbyMediums: Current Tracked Scanning Clients are : {NearbyConnections.EnvironmentMonitor, NearbySharing}
+12-27 13:23:46.744  1067  4720 I NearbySharing: Network state changed: NetworkState(isRestricted=false, isOnline=true, isCongested=false, isMetered=false, isWifiConnected=true)
+12-27 13:23:46.778 10774 11645 I DRS_LOG_ThreadTimer[DRS-Scheduler-1]: PSEUDO triggered, next=5m, base=5m, config:5min,effective=5m,screen=ON, policy=FixedInterval
+12-27 13:23:46.779 10774 11645 I DRS_LOG_UploadPipelineV2[DRS-Scheduler-1]: triggerPseudo() called, gate=UploadGateFacade{
+12-27 13:23:46.779 10774 11645 I DRS_LOG_UploadPipelineV2[DRS-Scheduler-1]:   BusinessRuleGate{mode=STANDALONE, enableNetRequest=true}
+12-27 13:23:46.779 10774 11645 I DRS_LOG_UploadPipelineV2[DRS-Scheduler-1]:   NetworkGate{networkReady=true, isWifi=true}
+12-27 13:23:46.779 10774 11645 I DRS_LOG_UploadPipelineV2[DRS-Scheduler-1]:   PerformanceGate{skipped(STANDALONE)}
+12-27 13:23:46.779 10774 11645 I DRS_LOG_UploadPipelineV2[DRS-Scheduler-1]:   EnvRecoveryDetector: EnvRecoveryDetector{standalone=true, state=IDLE, snapshot=EnvSnapshot{net=true, normalOk=true, rtOk=true}, lastNormalOk=true, lastRtOk=true}
+12-27 13:23:46.779 10774 11645 I DRS_LOG_UploadPipelineV2[DRS-Scheduler-1]:   envRecoveryListeners: 1
+12-27 13:23:46.779 10774 11645 I DRS_LOG_UploadPipelineV2[DRS-Scheduler-1]: }
+12-27 13:23:46.779 10774 11645 I DRS_LOG_GateStateManager[DRS-Scheduler-1]: resetCompensationBudget[Pseudo]: budget=2
+12-27 13:23:46.780 10774 11645 I DRS_LOG_ChannelTaskRunner[DRS-Scheduler-1]: [PSEUDO] upload_trigger request=ChannelTaskRequest{channelType=Pseudo, triggerReason=PSEUDO_PERIODIC, requestTimeMs=1798345426779, skipGateCheck=false, scheduledRun=false}
+12-27 13:23:46.780 10774 11645 I DRS_LOG_ThreadTimer[DRS-Scheduler-1]: PSEUDO thread scheduled, reason=loop, delay=5m
+12-27 13:23:46.780 10774  4856 I DRS_LOG_ChannelTaskRunner[DRS-Upload-Nr-62]: [PSEUDO] task_start submitMode=NEW_TASK request=ChannelTaskRequest{channelType=Pseudo, triggerReason=PSEUDO_PERIODIC, requestTimeMs=1798345426779, skipGateCheck=false, scheduledRun=false}
+12-27 13:23:46.801 10774  4856 I DRS_LOG_UploadBatchAssembler[DRS-Upload-Nr-62]: [PSEUDO] initial_snapshot round=1 appIdCount=0 appIds=[] wifi=true allowDcs=false cacheGen=923
+12-27 13:23:46.802 10774  4856 I DRS_LOG_UploadBatchAssembler[DRS-Upload-Nr-62]: [PSEUDO] final_supplement previousRound=1 knownAppIds=0 supplementedAppIds=[]
+12-27 13:23:46.803 10774  4856 I DRS_LOG_ChannelTaskRunner[DRS-Upload-Nr-62]: [PSEUDO] prepare_empty hadSuccess=false claimMissStop=false allUploaded=false loop=1
+12-27 13:23:46.803 10774  4856 I DRS_LOG_ChannelTaskRunner[DRS-Upload-Nr-62]: [PSEUDO] task_finish completed=true stopReason=TASK_COMPLETED successApps=0 skippedBatches=0 appErrors=0 envScenario=null allUploaded=false newDataDuringTask=false
+12-27 13:23:46.805  1869  3997 I OplusHansManager : uid=10421, pkg=com.ecr.helper.tool can not transition from M to F. reason: AsyncBinder
+12-27 13:23:46.812  1869  3997 I OplusHansManager : uid=10391, pkg=io.github.sds100.keymapper cannot transition from R to M, importance=accessibility
+12-27 13:23:46.813  1869  3997 I OplusHansManager : uid=10521, pkg=com.sameerasw.essentials cannot transition from R to M, importance=floatWindow
+12-27 13:23:46.816  1869  3997 I OplusHansManager : uid=10310, pkg=com.shrey.androiddex can not transition from M to F. reason: AsyncBinder
+12-27 13:23:46.820  1869  3997 I OplusHansManager : uid=10350, pkg=me.timschneeberger.rootlessjamesdsp can not transition from M to F. reason: AsyncBinder
+12-27 13:23:46.823  1869  3997 I OplusHansManager : uid=10534, pkg=com.github.ericytsang.screenfilter.app.android cannot transition from R to M, importance=accessibility
+12-27 13:23:47.048  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:47.168  5287  5287 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color,raw:pidof com.aniplex.kirarafantasia'
+12-27 13:23:47.209  1869  3631 W PackageConfigPersister: App-specific configuration not found for packageName: com.paget96.batteryguru and userId: 0
+12-27 13:23:47.254  1349  4969 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Received IBS_WAKE_IND: 0xFD
+12-27 13:23:47.254  1349  4969 D vendor.qti.bluetooth@1.0-ibs_handler: SerialClockVote: vote for UART CLK ON
+12-27 13:23:47.256  1349  4969 D vendor.qti.bluetooth@1.0-wake_lock: Acquire wakelock is acquired 
+12-27 13:23:47.257  1349  4969 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Writing IBS_WAKE_ACK
+12-27 13:23:47.260  3902  4978 E adv_data_processor: adv data modified, but len check fail or data invalid, stay intact
+12-27 13:23:47.261  3902  4978 E adv_data_processor: adv data modified, but len check fail or data invalid, stay intact
+12-27 13:23:47.296 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = FROZEN_TRANS, targetUid = 10314, pkgCmd = PKG_CMD_MAX
+12-27 13:23:47.298  1349  4969 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Received IBS_SLEEP_IND: 0xFE
+12-27 13:23:47.298  1349  4969 D vendor.qti.bluetooth@1.0-ibs_handler: SerialClockVote: vote for UART CLK OFF
+12-27 13:23:47.351  3921  3921 D OplusTelephonyController: onSignalStrengthChanged: SignalStrength=SignalStrength:{mCdma=CellSignalStrengthCdma: cdmaDbm=2147483647 cdmaEcio=2147483647 evdoDbm=2147483647 evdoEcio=2147483647 evdoSnr=2147483647 level=0,mGsm=CellSignalStrengthGsm: rssi=2147483647 ber=2147483647 mTa=2147483647 mLevel=0,mWcdma=CellSignalStrengthWcdma: ss=2147483647 ber=2147483647 rscp=2147483647 ecno=2147483647 level=0,mTdscdma=CellSignalStrengthTdscdma: rssi=2147483647 ber=2147483647 rscp=2147483647 level=0,mLte=CellSignalStrengthLte: rssi=-73 rsrp=-108 rsrq=-13 rssnr=0 cqiTableIndex=2147483647 cqi=2147483647 ta=2147483647 level=3 parametersUseForLevel=0,mNr=CellSignalStrengthNr:{ csiRsrp = 2147483647 csiRsrq = 2147483647 csiCqiTableIndex = 2147483647 csiCqiReport = [] ssRsrp = 2147483647 ssRsrq = 2147483647 ssSinr = 2147483647 level = 0 parametersUseForLevel = 0 timingAdvance = 2147483647 },primary=CellSignalStrengthLte}
+12-27 13:23:47.356  1349  4969 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Received IBS_WAKE_IND: 0xFD
+12-27 13:23:47.356  1349  4969 D vendor.qti.bluetooth@1.0-ibs_handler: SerialClockVote: vote for UART CLK ON
+12-27 13:23:47.356  1349  4969 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Writing IBS_WAKE_ACK
+12-27 13:23:47.359  3902  4978 E adv_data_processor: adv data modified, but len check fail or data invalid, stay intact
+12-27 13:23:47.359  1869  4003 I OplusHansManager : unfreeze uid: 10314 com.ss.android.ugc.tiktok.lite pids: [29568] reason: AsyncBinder scene: LcdOn
+12-27 13:23:47.361  1869  3997 I OplusHansManager : uid=10314, pkg=com.ss.android.ugc.tiktok.lite F exit(), F stay=1, reason=AsyncBinder
+12-27 13:23:47.397  1349  4969 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Received IBS_SLEEP_IND: 0xFE
+12-27 13:23:47.397  1349  4969 D vendor.qti.bluetooth@1.0-ibs_handler: SerialClockVote: vote for UART CLK OFF
+12-27 13:23:47.548  1349  4770 D vendor.qti.bluetooth@1.0-wake_lock: Release wakelock is released 
+12-27 13:23:47.756  1869  3997 I OplusHansManager : uid=10450, pkg=jp.co.yahoo.android.yshopping can not transition from M to F. reason: AsyncBinder
+12-27 13:23:47.829  1869  2569 D OplusSmartBrightnessController: handleMessage MSG_LUX_CHANGED, mLux:287.28973 luxQueue=[287.28973, 287.28973, 287.28973, 287.28973, 287.28973, 287.28973]
+12-27 13:23:48.062  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:48.174 29568 30356 E ActivityThread: Failed to find provider info for com.ss.android.ugc.tiktok.lite.apm
+12-27 13:23:48.238  1869  3320 D WifiStaIfaceHidlImpl: getCachedScanData is not implemented by HIDL
+12-27 13:23:48.253  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:true
+12-27 13:23:48.253  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:false
+12-27 13:23:48.264  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:true
+12-27 13:23:48.265  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:false
+12-27 13:23:48.298  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:48.323  1869  3997 I OplusHansManager : uid=10421, pkg=com.ecr.helper.tool F enter(), M stay=3
+12-27 13:23:48.327  1869  3997 I OplusHansManager : freeze uid: 10421 com.ecr.helper.tool pids: [8806] scene: LcdOn
+12-27 13:23:48.328 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = PKG, targetUid = 10421, pkgCmd = ADD_ONE_UID
+12-27 13:23:48.340  1869  3997 I OplusHansManager : uid=10310, pkg=com.shrey.androiddex F enter(), M stay=3
+12-27 13:23:48.344  1869  3997 I OplusHansManager : freeze uid: 10310 com.shrey.androiddex pids: [8829] scene: LcdOn
+12-27 13:23:48.346 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = PKG, targetUid = 10310, pkgCmd = ADD_ONE_UID
+12-27 13:23:48.350  1869  3997 I OplusHansManager : uid=10350, pkg=me.timschneeberger.rootlessjamesdsp F enter(), M stay=3
+12-27 13:23:48.352  1869  3997 I OplusHansManager : freeze uid: 10350 me.timschneeberger.rootlessjamesdsp pids: [9874] scene: LcdOn
+12-27 13:23:48.353 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = PKG, targetUid = 10350, pkgCmd = ADD_ONE_UID
+12-27 13:23:48.601  1869  3144 I JobServiceContext: Letting 9f679fc #u0a107/10367 com.android.vending/com.google.android.finsky.scheduler.process.backgroundimpl.PhoneskyJobServiceBackground continue to run past min execution time
+12-27 13:23:48.868  1869  3997 I OplusHansManager : uid=10314, pkg=com.ss.android.ugc.tiktok.lite can not transition from M to F. reason: AsyncBinder
+12-27 13:23:49.049  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:49.077  1869  2569 D OplusSmartBrightnessController: handleMessage MSG_LUX_CHANGED, mLux:287.28973 luxQueue=[287.28973, 287.28973, 287.28973, 287.28973, 287.28973, 287.28973]
+12-27 13:23:49.248  5287  5287 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color,raw:pidof com.aniplex.kirarafantasia'
+12-27 13:23:49.272  1869  3997 I OplusHansManager : uid=10450, pkg=jp.co.yahoo.android.yshopping F enter(), M stay=3
+12-27 13:23:49.277  1869  3997 I OplusHansManager : freeze uid: 10450 jp.co.yahoo.android.yshopping pids: [28699] scene: LcdOn
+12-27 13:23:49.278 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = PKG, targetUid = 10450, pkgCmd = ADD_ONE_UID
+12-27 13:23:49.328 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = FROZEN_TRANS, targetUid = 10421, pkgCmd = PKG_CMD_MAX
+12-27 13:23:49.346 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = FROZEN_TRANS, targetUid = 10310, pkgCmd = PKG_CMD_MAX
+12-27 13:23:49.352 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = FROZEN_TRANS, targetUid = 10350, pkgCmd = PKG_CMD_MAX
+12-27 13:23:49.427 29568 30491 W NaviWarn: StackPtr is not 8-byte aligned.
+12-27 13:23:49.933  1412  1570 D vendor.oplus.hardware.charger-V3-service: read content:,337,322,4362,4362,0,500,3400,100,100,1,4,-1,4900,100,1,1048704,1,1,0,0,4435,0,0,0,0,0,1,0,-2740,0,4,2,0,0
+12-27 13:23:49.933  1412  1570 D vendor.oplus.hardware.charger-V3-service: , ret_value:107
+12-27 13:23:49.934  1412  1570 D vendor.oplus.hardware.charger-V3-service: gmtime: 2026-12-27-13-23-49
+12-27 13:23:50.047  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:50.117  1453  5066 D SurfaceFlinger: captureDisplay from pid 1453 uid -1 display 4630946962717273473
+12-27 13:23:50.206  1869  4182 W PackageConfigPersister: App-specific configuration not found for packageName: com.paget96.batteryguru and userId: 0
+12-27 13:23:50.217  1869  3631 W PackageConfigPersister: App-specific configuration not found for packageName: com.paget96.batteryguru and userId: 0
+12-27 13:23:50.223  1869  3631 D NotificationService--NotificationRecord: isSupportRearLight , isRearLight = false mLedRM = false isMultilLed = false
+12-27 13:23:50.224  1869  3631 I OplusStatusBarManagerServiceEnhance:  getTopIsFullscreen mTopIsFullscreen: false
+12-27 13:23:50.224  1869  3631 W ActivityManager: Permission Denial: getTopApplicationInfo from pid=16441, uid=10549 requires oplus.permission.OPLUS_COMPONENT_SAFE
+12-27 13:23:50.224  1869  3631 E OplusNotificationCenter: getForegroundApplication exception
+12-27 13:23:50.225  1869  1869 D NotificationService--OplusNotificationManagerServiceExtImpl: isForwardToAssistants: true, case : Is local notification
+12-27 13:23:50.225  1869  1869 D NotificationService: This application enqueue notifications is need postDelayed mcsAssistantDelayTime: 100
+12-27 13:23:50.248  1869  4003 I OplusHansManager : unfreeze uid: 10421 com.ecr.helper.tool pids: [8806] reason: AsyncBinder scene: LcdOn
+12-27 13:23:50.249  1869  3997 I OplusHansManager : uid=10421, pkg=com.ecr.helper.tool F exit(), F stay=1, reason=AsyncBinder
+12-27 13:23:50.250  1869  4003 I OplusHansManager : unfreeze uid: 10310 com.shrey.androiddex pids: [8829] reason: AsyncBinder scene: LcdOn
+12-27 13:23:50.251  1869  3997 I OplusHansManager : uid=10310, pkg=com.shrey.androiddex F exit(), F stay=1, reason=AsyncBinder
+12-27 13:23:50.252  1869  4003 I OplusHansManager : unfreeze uid: 10350 me.timschneeberger.rootlessjamesdsp pids: [9874] reason: AsyncBinder scene: LcdOn
+12-27 13:23:50.253  1869  3997 I OplusHansManager : uid=10350, pkg=me.timschneeberger.rootlessjamesdsp F exit(), F stay=1, reason=AsyncBinder
+12-27 13:23:50.263  1869  3320 D WifiStaIfaceHidlImpl: getCachedScanData is not implemented by HIDL
+12-27 13:23:50.270  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:true
+12-27 13:23:50.270  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:false
+12-27 13:23:50.270  3567  3567 E tztt    : updateNotificationListOnKg size:0
+12-27 13:23:50.272  3567  4105 D WifiStatusTracker: mNetworkCallback onCapabilitiesChanged network:168 mPrimaryNetworkId:168
+12-27 13:23:50.278  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:true
+12-27 13:23:50.278  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:false
+12-27 13:23:50.278  1067 11751 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS ignoring one-way or null-reply transaction due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+12-27 13:23:50.279  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:true
+12-27 13:23:50.279  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:false
+12-27 13:23:50.280 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = FROZEN_TRANS, targetUid = 10450, pkgCmd = PKG_CMD_MAX
+12-27 13:23:50.281 16867 16970 D NetworkChangeCallback: onCapabilitiesChanged: cachedDefaultNetwork=168 iface=wlan0
+12-27 13:23:50.282 16867  7413 D gojni   : NetworkChangeCallback: onCapabilitiesChanged: cachedDefaultNetwork=168 iface=wlan0
+12-27 13:23:50.283  1869  3421 D SystemNetworkObserver: wifi network 168 nc changed, primary=true
+12-27 13:23:50.283  1869  3421 D SystemNetworkObserver: default network nc changed 168
+12-27 13:23:50.283  3567  4105 I SystemUi--Statusbar: NetworkController.WifiSignalController-->handleStatusUpdated state=3 enabled=true connected=true isDefaultNetwork=true rssi=-72 level=3 wifiStandard=5 statusLabel=null isDirty=false
+12-27 13:23:50.288  1869  4003 I OplusHansManager : unfreeze uid: 10450 jp.co.yahoo.android.yshopping pids: [28699] reason: AsyncBinder scene: LcdOn
+12-27 13:23:50.288 15202 15246 I ehnb    : Connection state change: onCapabilitiesChanged, data connection: WIFI, manual connection eligibility: false, ntn roaming: false
+12-27 13:23:50.289 15202 15246 I ehnb    : New default data network: wifi
+12-27 13:23:50.290  1869  3997 I OplusHansManager : uid=10450, pkg=jp.co.yahoo.android.yshopping F exit(), F stay=1, reason=AsyncBinder
+12-27 13:23:50.291  1869  6187 D OplusSlaNetworkManager: isPrimaryWifi:true network:168
+12-27 13:23:50.291  8805  8962 I ONet.Lan_LanConnectManager: (LanConnectivityReceiver.java:10)onRssiChanged, but do not need sync to remote!
+12-27 13:23:50.292  1067  4828 I NearbyMediums: Wifi changed new SSID: [REDACTED]
+12-27 13:23:50.292  1067  4828 I NearbyMediums: WifiLanConnectivityInfo is not changed, skip notify.
+12-27 13:23:50.298  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:50.309  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:50.323  1453  5066 D SurfaceFlinger: captureDisplay from pid 1453 uid -1 display 4630946962717273473
+12-27 13:23:50.327  1869  2569 D OplusSmartBrightnessController: handleMessage MSG_LUX_CHANGED, mLux:287.28973 luxQueue=[287.28973, 287.28973, 287.28973, 287.28973, 287.28973, 287.28973]
+12-27 13:23:50.388  1869  3997 I OplusHansManager : uid=10314, pkg=com.ss.android.ugc.tiktok.lite F enter(), M stay=3
+12-27 13:23:50.402  1869  3997 I OplusHansManager : freeze uid: 10314 com.ss.android.ugc.tiktok.lite pids: [29568] scene: LcdOn
+12-27 13:23:50.404 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = PKG, targetUid = 10314, pkgCmd = ADD_ONE_UID
+12-27 13:23:50.424  1349  4969 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Received IBS_WAKE_IND: 0xFD
+12-27 13:23:50.424  1349  4969 D vendor.qti.bluetooth@1.0-ibs_handler: SerialClockVote: vote for UART CLK ON
+12-27 13:23:50.426  1349  4969 D vendor.qti.bluetooth@1.0-wake_lock: Acquire wakelock is acquired 
+12-27 13:23:50.426  1349  4969 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Writing IBS_WAKE_ACK
+12-27 13:23:50.430  3902  4978 E adv_data_processor: adv data modified, but len check fail or data invalid, stay intact
+12-27 13:23:50.453  3567  3567 I SystemUi--Keyguard: OplusLockScreenWallpaper-->loadBitmap drawable true, type: 0
+12-27 13:23:50.456  1869  6187 D NotificationService--OplusNavigationManager: Notification--isSuppressedByDriveMode--userId:-1,mode:false
+12-27 13:23:50.470  1349  4969 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Received IBS_SLEEP_IND: 0xFE
+12-27 13:23:50.470  1349  4969 D vendor.qti.bluetooth@1.0-ibs_handler: SerialClockVote: vote for UART CLK OFF
+12-27 13:23:50.502  3567  3567 E tztt    : updateNotificationListOnKg size:0
+12-27 13:23:50.508  1349  4969 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Received IBS_WAKE_IND: 0xFD
+12-27 13:23:50.508  1349  4969 D vendor.qti.bluetooth@1.0-ibs_handler: SerialClockVote: vote for UART CLK ON
+12-27 13:23:50.508  1349  4969 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Writing IBS_WAKE_ACK
+12-27 13:23:50.510  3902  4978 E adv_data_processor: adv data modified, but len check fail or data invalid, stay intact
+12-27 13:23:50.515  3567  3567 I SystemUi--Keyguard: KeyguardUtils-->density is 0 sInitialDisplayDensity:480
+12-27 13:23:50.532  3567  4288 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-27 13:23:50.532  3921  3921 D OplusTelephonyController: onSignalStrengthChanged: SignalStrength=SignalStrength:{mCdma=CellSignalStrengthCdma: cdmaDbm=2147483647 cdmaEcio=2147483647 evdoDbm=2147483647 evdoEcio=2147483647 evdoSnr=2147483647 level=0,mGsm=CellSignalStrengthGsm: rssi=2147483647 ber=2147483647 mTa=2147483647 mLevel=0,mWcdma=CellSignalStrengthWcdma: ss=2147483647 ber=2147483647 rscp=2147483647 ecno=2147483647 level=0,mTdscdma=CellSignalStrengthTdscdma: rssi=2147483647 ber=2147483647 rscp=2147483647 level=0,mLte=CellSignalStrengthLte: rssi=-73 rsrp=-108 rsrq=-14 rssnr=-1 cqiTableIndex=2147483647 cqi=2147483647 ta=2147483647 level=2 parametersUseForLevel=0,mNr=CellSignalStrengthNr:{ csiRsrp = 2147483647 csiRsrq = 2147483647 csiCqiTableIndex = 2147483647 csiCqiReport = [] ssRsrp = 2147483647 ssRsrq = 2147483647 ssSinr = 2147483647 level = 0 parametersUseForLevel = 0 timingAdvance = 2147483647 },primary=CellSignalStrengthLte}
+12-27 13:23:50.538  3567  4288 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-27 13:23:50.539  1869  4003 I OplusHansManager : unfreeze uid: 10314 com.ss.android.ugc.tiktok.lite pids: [29568] reason: AsyncBinder scene: LcdOn
+12-27 13:23:50.540  1869  3997 I OplusHansManager : uid=10314, pkg=com.ss.android.ugc.tiktok.lite F exit(), F stay=0, reason=AsyncBinder
+12-27 13:23:50.540  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:50.542  3567  3567 I SystemUi--Keyguard: KeyguardUtils-->density is 0 sInitialDisplayDensity:480
+12-27 13:23:50.544  3567  3567 I SystemUi--Keyguard: KeyguardUtils-->density is 0 sInitialDisplayDensity:480
+12-27 13:23:50.549  1349  4969 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Received IBS_SLEEP_IND: 0xFE
+12-27 13:23:50.549  1349  4969 D vendor.qti.bluetooth@1.0-ibs_handler: SerialClockVote: vote for UART CLK OFF
+12-27 13:23:50.560  4045  4045 D SubsysBroadcastManager: onReceive action:android.intent.action.BATTERY_CHANGED
+12-27 13:23:50.562  3567  3567 E tztt    : updateNotificationListOnKg size:0
+12-27 13:23:50.563  6099  6099 E VendorNfcService: changeNfcStateByWirelessCharge: feature WIRELESS_CHARGING = true; mIsWirelessCharging: false; mIsReverseChargingSwitchOpen: false; mNfcWorkMode: 0; isOverSeaRegion() = true
+12-27 13:23:50.564 32491 32491 D DeviceStatisticsService: onReceive: action= android.intent.action.BATTERY_CHANGED
+12-27 13:23:50.567  3567  3567 I SystemUi--Keyguard: KeyguardUtils-->density is 0 sInitialDisplayDensity:480
+12-27 13:23:50.568  3547  3834 E Battery : a: getAISleepDuration: predictResult is null.
+12-27 13:23:50.568  3547  3834 E Battery : ChargeProtectionUtils: First Alarm is Sun Dec 27 08:20:00 GMT+09:00 2026, nowRtc  = Sun Dec 27 13:23:50 GMT+09:00 2026, too close , ignore it.
+12-27 13:23:50.568  3547  3834 E Battery : ChargeProtectionUtils: mCanlendarTmp.isEmpty()!
+12-27 13:23:50.570  3567  3567 I SystemUi--Statusbar: BatteryControllerExt-->handleBroadcast() : broadcast = android.intent.action.BATTERY_CHANGED, charging = false, wirelessCharging = false, wirelessChargingReverse = false, pluggedIn = true, full = true, error = false, plugged = 2, status = 5, notifyCode = 100000000000010000000, wirelessReverseChgType = 0, level = 100
+12-27 13:23:50.570  3567  3567 I SystemUi--Statusbar: BatteryRepository-->model: BatteryStateModel:(level: 100, pluggedInWireless: false, charging: false, wirelessChargingReverse: false)
+12-27 13:23:50.570  3567  3567 W SystemUi--Keyguard: ChargingAnimationImpl-->BatteryStatus is same as last time , return
+12-27 13:23:50.586  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:50.631  1869  6187 W ProcessStats: Tracking association SourceState{cc765c2 com.android.launcher/10203 BTop #855644} whose proc state 2 is better than process ProcessState{611c3cd com.google.android.googlequicksearchbox:googleapp/10114 pkg=com.google.android.googlequicksearchbox} proc state 4 (2 skipped)
+12-27 13:23:50.700  1349  4770 D vendor.qti.bluetooth@1.0-wake_lock: Release wakelock is released 
+12-27 13:23:50.798  1067  4828 I NearbySharing: Network state changed: NetworkState(isRestricted=false, isOnline=true, isCongested=false, isMetered=false, isWifiConnected=true)
+12-27 13:23:51.061  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:51.067  1869  6187 W PackageConfigPersister: App-specific configuration not found for packageName: com.paget96.batteryguru and userId: 0
+12-27 13:23:51.313  5287  5287 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color,raw:pidof com.aniplex.kirarafantasia'
+12-27 13:23:51.345  1067  1079 W OplusExSystemServiceHelper: checkOplusExSystemService intent getComponent is null
+12-27 13:23:51.349  1067  1067 D WearableService: Creating wearable service asynchronously.
+12-27 13:23:51.360  1067  1079 D WearableService: onGetService: waiting for onCreate to be completed.
+12-27 13:23:51.373  1067 19974 I Wear_Controller: Wearable module requires a companion app to be installed.
+12-27 13:23:51.373  1067 19974 I WearableService: Wearable Services not starting. Wear is not available on this device: MISSING_COMPANION_APP
+12-27 13:23:51.373  1067  1079 W WearableService: onGetService: Wear is not available on this device. Calling package: <hidden#2bc9a8e>
+12-27 13:23:51.406 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = FROZEN_TRANS, targetUid = 10314, pkgCmd = PKG_CMD_MAX
+12-27 13:23:51.582  1869  2569 D OplusSmartBrightnessController: handleMessage MSG_LUX_CHANGED, mLux:287.28973 luxQueue=[287.28973, 287.28973, 287.28973, 287.28973, 287.28973, 287.28973]
+12-27 13:23:51.700  1869  6187 D UsageStatsService: User[0] type=0 b=1798345430697 e=1798345431696 cb=1798330523372 ce=1798345431341 disk=0 all=0
+12-27 13:23:51.757  1869  3997 I OplusHansManager : uid=10421, pkg=com.ecr.helper.tool can not transition from M to F. reason: AsyncBinder
+12-27 13:23:51.761  1869  3997 I OplusHansManager : uid=10310, pkg=com.shrey.androiddex can not transition from M to F. reason: AsyncBinder
+12-27 13:23:51.766  1869  3997 I OplusHansManager : uid=10350, pkg=me.timschneeberger.rootlessjamesdsp can not transition from M to F. reason: AsyncBinder
+12-27 13:23:51.794  1869  3997 I OplusHansManager : uid=10450, pkg=jp.co.yahoo.android.yshopping can not transition from M to F. reason: AsyncBinder
+12-27 13:23:52.043  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:52.043  1869  3997 I OplusHansManager : uid=10314, pkg=com.ss.android.ugc.tiktok.lite can not transition from M to F. reason: AsyncBinder
+12-27 13:23:52.288  1869  3320 D WifiStaIfaceHidlImpl: getCachedScanData is not implemented by HIDL
+12-27 13:23:52.305  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:true
+12-27 13:23:52.306  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:false
+12-27 13:23:52.318  3567  4105 D WifiStatusTracker: mNetworkCallback onCapabilitiesChanged network:168 mPrimaryNetworkId:168
+12-27 13:23:52.323  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:true
+12-27 13:23:52.323  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:false
+12-27 13:23:52.324  1067  1079 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS ignoring one-way or null-reply transaction due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+12-27 13:23:52.324  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:true
+12-27 13:23:52.324  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:false
+12-27 13:23:52.326  3567  4105 I SystemUi--Statusbar: NetworkController.WifiSignalController-->handleStatusUpdated state=3 enabled=true connected=true isDefaultNetwork=true rssi=-71 level=3 wifiStandard=5 statusLabel=null isDirty=false
+12-27 13:23:52.327  1869  3421 D SystemNetworkObserver: wifi network 168 nc changed, primary=true
+12-27 13:23:52.327  1869  3421 D SystemNetworkObserver: default network nc changed 168
+12-27 13:23:52.327 16867 16970 D NetworkChangeCallback: onCapabilitiesChanged: cachedDefaultNetwork=168 iface=wlan0
+12-27 13:23:52.328 16867  7435 D gojni   : NetworkChangeCallback: onCapabilitiesChanged: cachedDefaultNetwork=168 iface=wlan0
+12-27 13:23:52.330  1067  4828 I NearbyMediums: Wifi changed new SSID: [REDACTED]
+12-27 13:23:52.330  1067  4828 I NearbyMediums: WifiLanConnectivityInfo is not changed, skip notify.
+12-27 13:23:52.333  1869  6187 D OplusSlaNetworkManager: isPrimaryWifi:true network:168
+12-27 13:23:52.334  8805  8962 I ONet.Lan_LanConnectManager: (LanConnectivityReceiver.java:10)onRssiChanged, but do not need sync to remote!
+12-27 13:23:52.335 15202 15246 I ehnb    : Connection state change: onCapabilitiesChanged, data connection: WIFI, manual connection eligibility: false, ntn roaming: false
+12-27 13:23:52.336 15202 15246 I ehnb    : New default data network: wifi
+12-27 13:23:52.830  1869  2569 D OplusSmartBrightnessController: handleMessage MSG_LUX_CHANGED, mLux:287.28973 luxQueue=[287.28973, 287.28973, 287.28973, 287.28973, 287.28973, 287.28973]
+12-27 13:23:52.833  1067  4828 I NearbySharing: Network state changed: NetworkState(isRestricted=false, isOnline=true, isCongested=false, isMetered=false, isWifiConnected=true)
+12-27 13:23:53.054  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:53.276  1869  3997 I OplusHansManager : uid=10421, pkg=com.ecr.helper.tool F enter(), M stay=3
+12-27 13:23:53.280  1869  3997 I OplusHansManager : freeze uid: 10421 com.ecr.helper.tool pids: [8806] scene: LcdOn
+12-27 13:23:53.282 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = PKG, targetUid = 10421, pkgCmd = ADD_ONE_UID
+12-27 13:23:53.287  1869  3997 I OplusHansManager : uid=10310, pkg=com.shrey.androiddex F enter(), M stay=3
+12-27 13:23:53.290  1869  3997 I OplusHansManager : freeze uid: 10310 com.shrey.androiddex pids: [8829] scene: LcdOn
+12-27 13:23:53.291 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = PKG, targetUid = 10310, pkgCmd = ADD_ONE_UID
+12-27 13:23:53.294  1869  3997 I OplusHansManager : uid=10350, pkg=me.timschneeberger.rootlessjamesdsp F enter(), M stay=3
+12-27 13:23:53.298  1869  3997 I OplusHansManager : freeze uid: 10350 me.timschneeberger.rootlessjamesdsp pids: [9874] scene: LcdOn
+12-27 13:23:53.299 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = PKG, targetUid = 10350, pkgCmd = ADD_ONE_UID
+12-27 13:23:53.304  1869  3997 I OplusHansManager : uid=10450, pkg=jp.co.yahoo.android.yshopping F enter(), M stay=3
+12-27 13:23:53.308  1869  3997 I OplusHansManager : freeze uid: 10450 jp.co.yahoo.android.yshopping pids: [28699] scene: LcdOn
+12-27 13:23:53.309 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = PKG, targetUid = 10450, pkgCmd = ADD_ONE_UID
+12-27 13:23:53.403  5287  5287 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color,raw:pidof com.aniplex.kirarafantasia'
+12-27 13:23:53.450  1349  4969 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Received IBS_WAKE_IND: 0xFD
+12-27 13:23:53.450  1349  4969 D vendor.qti.bluetooth@1.0-ibs_handler: SerialClockVote: vote for UART CLK ON
+12-27 13:23:53.452  1349  4969 D vendor.qti.bluetooth@1.0-wake_lock: Acquire wakelock is acquired 
+12-27 13:23:53.452  1349  4969 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Writing IBS_WAKE_ACK
+12-27 13:23:53.453  3902  4978 E adv_data_processor: adv data modified, but len check fail or data invalid, stay intact
+12-27 13:23:53.493  1349  4969 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Received IBS_SLEEP_IND: 0xFE
+12-27 13:23:53.494  1349  4969 D vendor.qti.bluetooth@1.0-ibs_handler: SerialClockVote: vote for UART CLK OFF
+12-27 13:23:53.551  1869  3997 I OplusHansManager : uid=10314, pkg=com.ss.android.ugc.tiktok.lite F enter(), M stay=3
+12-27 13:23:53.565  1869  3997 I OplusHansManager : freeze uid: 10314 com.ss.android.ugc.tiktok.lite pids: [29568] scene: LcdOn
+12-27 13:23:53.567 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = PKG, targetUid = 10314, pkgCmd = ADD_ONE_UID
+12-27 13:23:53.646  1349  4770 D vendor.qti.bluetooth@1.0-wake_lock: Release wakelock is released 
+12-27 13:23:53.699  1869  6187 W PackageConfigPersister: App-specific configuration not found for packageName: com.paget96.batteryguru and userId: 0
+12-27 13:23:53.743  3921  3921 D OplusTelephonyController: onSignalStrengthChanged: SignalStrength=SignalStrength:{mCdma=CellSignalStrengthCdma: cdmaDbm=2147483647 cdmaEcio=2147483647 evdoDbm=2147483647 evdoEcio=2147483647 evdoSnr=2147483647 level=0,mGsm=CellSignalStrengthGsm: rssi=2147483647 ber=2147483647 mTa=2147483647 mLevel=0,mWcdma=CellSignalStrengthWcdma: ss=2147483647 ber=2147483647 rscp=2147483647 ecno=2147483647 level=0,mTdscdma=CellSignalStrengthTdscdma: rssi=2147483647 ber=2147483647 rscp=2147483647 level=0,mLte=CellSignalStrengthLte: rssi=-73 rsrp=-108 rsrq=-13 rssnr=1 cqiTableIndex=2147483647 cqi=2147483647 ta=2147483647 level=3 parametersUseForLevel=0,mNr=CellSignalStrengthNr:{ csiRsrp = 2147483647 csiRsrq = 2147483647 csiCqiTableIndex = 2147483647 csiCqiReport = [] ssRsrp = 2147483647 ssRsrq = 2147483647 ssSinr = 2147483647 level = 0 parametersUseForLevel = 0 timingAdvance = 2147483647 },primary=CellSignalStrengthLte}
+12-27 13:23:53.750  1869  4003 I OplusHansManager : unfreeze uid: 10314 com.ss.android.ugc.tiktok.lite pids: [29568] reason: AsyncBinder scene: LcdOn
+12-27 13:23:53.750  1869  3997 I OplusHansManager : uid=10314, pkg=com.ss.android.ugc.tiktok.lite F exit(), F stay=0, reason=AsyncBinder
+12-27 13:23:53.821  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:54.042  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:54.079  1869  2569 D OplusSmartBrightnessController: handleMessage MSG_LUX_CHANGED, mLux:287.28973 luxQueue=[287.28973, 287.28973, 287.28973, 287.28973, 287.28973, 287.28973]
+12-27 13:23:54.275  1869  3614 I Osense-BaseDecisionMaker: notifySceneToAthenaPolicy: SCENE_RES_IO_PSI, bundle: Bundle[{ioLevel=3}]
+12-27 13:23:54.275  1869  3614 I Osense-BaseDecisionMaker: OSense not supported scene! SCENE_RES_IO_PSI
+12-27 13:23:54.284 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = FROZEN_TRANS, targetUid = 10421, pkgCmd = PKG_CMD_MAX
+12-27 13:23:54.291 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = FROZEN_TRANS, targetUid = 10310, pkgCmd = PKG_CMD_MAX
+12-27 13:23:54.300 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = FROZEN_TRANS, targetUid = 10350, pkgCmd = PKG_CMD_MAX
+12-27 13:23:54.309 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = FROZEN_TRANS, targetUid = 10450, pkgCmd = PKG_CMD_MAX
+12-27 13:23:54.315  1869  3320 D WifiStaIfaceHidlImpl: getCachedScanData is not implemented by HIDL
+12-27 13:23:54.325  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:true
+12-27 13:23:54.326  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:false
+12-27 13:23:54.338  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:true
+12-27 13:23:54.338  1869  3421 D OplusSplitScreenManagerService: com.android.launcher supportsSplitScreen by forceResizable activity return:false
+12-27 13:23:54.568 10154 10174 D IHansComunication: HANS sendMessageToKernel: threadId = 508105309360, netLinkSetup = 1, type = FROZEN_TRANS, targetUid = 10314, pkgCmd = PKG_CMD_MAX
+12-27 13:23:54.935  1412  1570 D vendor.oplus.hardware.charger-V3-service: read content:,337,322,4347,4347,0,500,3400,100,100,1,4,-1,4900,100,1,1048704,1,1,0,0,4435,0,0,0,0,0,1,0,-2740,0,4,2,0,0
+12-27 13:23:54.935  1412  1570 D vendor.oplus.hardware.charger-V3-service: , ret_value:107
+12-27 13:23:54.936  1412  1570 D vendor.oplus.hardware.charger-V3-service: gmtime: 2026-12-27-13-23-54
+12-27 13:23:55.066  1389 28481 I SDM     : HWPeripheralDRM::SetPanelFeature: Set Panel feature property 7
+12-27 13:23:55.123  1453  5066 D SurfaceFlinger: captureDisplay from pid 1453 uid -1 display 4630946962717273473
+12-27 13:23:55.260  1869  3997 I OplusHansManager : uid=10314, pkg=com.ss.android.ugc.tiktok.lite can not transition from M to F. reason: AsyncBinder
+12-27 13:23:55.469  5287  5287 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color,raw:pidof com.aniplex.kirarafantasia'
+12-27 13:23:55.513  5287  5287 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color:export ANDROID_LOG_TAGS=''; exec logcat '-d''

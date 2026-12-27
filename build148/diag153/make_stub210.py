@@ -1,0 +1,65 @@
+from keystone import Ks, KS_ARCH_ARM64, KS_MODE_LITTLE_ENDIAN
+import struct
+from capstone import Cs, CS_ARCH_ARM64, CS_MODE_LITTLE_ENDIAN
+ks=Ks(KS_ARCH_ARM64, KS_MODE_LITTLE_ENDIAN); md=Cs(CS_ARCH_ARM64, CS_MODE_LITTLE_ENDIAN)
+STUB=0x25000; SPLIT=0x1a000
+lo=SPLIT&0xffff; hi=(SPLIT>>16)&0xffff
+tail_len=0xc000
+lines=[]; A=lines.append
+A('sub sp, sp, #0xa0')
+A('str x0, [sp]'); A('str x1, [sp, #8]'); A('str x2, [sp, #0x10]'); A('str x30, [sp, #0x18]')
+A('adr x16, #0'); A('str x16, [sp, #0x20]')
+A('cmp x0, x16'); A('b.lo pass')
+A('mov x12, #0x6000'); A('movk x12, #2, lsl #16'); A('add x12, x16, x12')
+A('cmp x0, x12'); A('b.hs pass')
+A('cbnz x1, skip')
+A('mov x12, #0xb8c'); A('and x13, x30, #0xfff'); A('cmp x13, x12'); A('b.ne skip')
+A('mov x9, x0'); A('mov x10, x1'); A('mov x11, x2')
+# v179 log gate-pass / fatal entries: record {tag=0x179, n, x0,x1,x2,x30} if counter<64
+A('b nolog')
+A('mov x12, #0x4c50'); A('movk x12, #1, lsl #16'); A('add x12, x16, x12'); A('ldr x13, [x12]'); A('cmp x13, #64'); A('b.hs nolog')
+A('add x13, x13, #1'); A('str x13, [x12]')
+A('mov x12, #0x4ca0'); A('movk x12, #1, lsl #16'); A('add x12, x16, x12'); A('ldr x14, [x12]')
+A('mov x15, #0x179'); A('str x15, [sp, #0x60]'); A('str x0, [sp, #0x68]'); A('str x1, [sp, #0x70]'); A('str x2, [sp, #0x78]'); A('str x30, [sp, #0x80]')
+A('mov x0, x14'); A('add x1, sp, #0x60'); A('mov x2, #40'); A('mov x8, #0x40'); A('svc #0')
+A('nolog:')
+A('str x9, [sp, #0x28]'); A('str x10, [sp, #0x30]'); A('str x11, [sp, #0x38]')
+# v189 probe: flip pages [max(dst,seg+26000)..dst+len) RW3 per-page; stop at first unmapped; clip->[sp,#0x40]
+A('mov x13, x9'); A('bic x13, x13, #0xfff')
+A('mov x12, #0x6000'); A('movk x12, #2, lsl #16'); A('add x12, x16, x12')
+A('cmp x13, x12'); A('b.hs probe'); A('mov x13, x12')
+A('probe:'); A('add x14, x9, x11'); A('cmp x13, x14'); A('b.hs pdone')
+A('mov x0, x13'); A('mov x1, #0x1000'); A('mov x2, #3'); A('mov x8, #0xe2'); A('svc #0')
+A('cbnz x0, pdone'); A('add x13, x13, #0x1000'); A('b probe')
+A('pdone:'); A('str x13, [sp, #0x40]')
+# flip RW: 0..0x14000 prot3 len0x14000; 0x16000.. prot3 len tail
+A('mov x0, x16'); A('mov x1, #0x4000'); A('movk x1, #1, lsl #16'); A('mov x2, #3'); A('mov x8, #0xe2'); A('svc #0')
+A('mov x8, #%d'%lo); A('movk x8, #%d, lsl #16'%hi); A('add x0, x16, x8')
+A('ldr x1, [sp, #0x40]'); A('sub x1, x1, x0'); A('mov x2, #3'); A('mov x8, #0xe2'); A('svc #0')
+# RX pages 14000..16000 remain RX (unchanged)
+A('passfat:')
+A('ldr x0, [sp]'); A('ldr x1, [sp, #8]'); A('ldr x2, [sp, #0x10]')
+A('mov x12, #0x4980'); A('movk x12, #1, lsl #16'); A('add x12, x16, x12'); A('ldr x12, [x12]')
+A('mov x13, #0x5c5c'); A('sub x13, x12, x13'); A('str x13, [sp, #0x48]'); A('sub sp, sp, #0x60'); A('blr x12'); A('add sp, sp, #0x60'); A('ldr x14, [sp, #0x48]')
+A('ldr x1, [x14]'); A('ldr x2, [x14, #8]'); A('ldr x5, [x24]'); A('ldr x6, [x24, #8]'); A('mov x7, x24'); A('mov x4, #0'); A('ldr w4, [x4]')
+A('nop')
+A('b flipback')
+A('fb:')
+A('flipback:')
+A('mov x0, x16'); A('mov x1, #0x4000'); A('movk x1, #1, lsl #16'); A('mov x2, #5'); A('mov x8, #0xe2'); A('svc #0')
+A('add x0, x16, #4, lsl #12'); A('mov x1, #0x2000'); A('mov x2, #5'); A('mov x8, #0xe2'); A('svc #0')
+A('mov x8, #%d'%lo); A('movk x8, #%d, lsl #16'%hi); A('add x0, x16, x8')
+A('ldr x1, [sp, #0x40]'); A('sub x1, x1, x0'); A('mov x2, #3'); A('mov x8, #0xe2'); A('svc #0')
+A('ldr x0, [sp]'); A('ldr x30, [sp, #0x18]'); A('ldr x16, [sp, #0x20]'); A('add sp, sp, #0xa0'); A('ret')
+A('skip:')
+A('ldr x0, [sp]'); A('ldr x30, [sp, #0x18]'); A('ldr x16, [sp, #0x20]'); A('add sp, sp, #0xa0'); A('ret')
+A('pass:')
+A('ldr x0, [sp]'); A('ldr x1, [sp, #8]'); A('ldr x2, [sp, #0x10]'); A('ldr x30, [sp, #0x18]'); A('ldr x16, [sp, #0x20]'); A('add sp, sp, #0xa0')
+A('mov x12, #0x4980'); A('movk x12, #1, lsl #16'); A('add x12, x16, x12'); A('ldr x12, [x12]'); A('sub sp, sp, #0x60'); A('blr x12'); A('add sp, sp, #0x60'); A('b flipback')
+code,_=ks.asm(chr(10).join(lines),STUB); code=bytearray(bytes(code))
+for i in md.disasm(bytes(code),STUB):
+    if i.mnemonic=='adr' and i.op_str.startswith('x16'):
+        off=i.address-STUB; imm=-(STUB+off); w=(0x10000000|((imm&3)<<29)|(((imm>>2)&0x7ffff)<<5)|16)&0xffffffff; struct.pack_into('<I',code,off,w)
+code=bytes(code)
+open('build148/diag153/tramp210stub.hex','w').write(code.hex())
+print('stub160 len',len(code),'end',hex(STUB+len(code)))
